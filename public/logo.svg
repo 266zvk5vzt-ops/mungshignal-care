@@ -1,0 +1,23 @@
+<svg width="164" height="116" viewBox="0 0 240 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="멍쉬그널 케어 로고">
+            <path d="M115 95L188 127L115 160L42 127L115 95Z" stroke="#1A6332" stroke-width="7" stroke-linejoin="round" fill="#FFFFFF"/>
+            <path d="M115 103L174 127L115 151L56 127L115 103Z" stroke="#8AC926" stroke-width="4" stroke-linejoin="round" fill="#F8FBF8"/>
+            <path d="M115 113C115 113 102 129 102 136.5C102 143.956 107.82 149 115 149C122.18 149 128 143.956 128 136.5C128 129 115 113 115 113Z" fill="#FBBF24"/>
+            <path d="M111 135C111 131.5 114 126.5 114 126.5" stroke="#FFF6D6" stroke-width="2.5" stroke-linecap="round"/>
+            <g transform="rotate(-12 184 118)">
+              <rect x="155" y="102" width="46" height="30" rx="11" fill="#1A6332"/>
+              <rect x="159" y="106" width="8" height="22" rx="4" fill="#8AC926"/>
+              <rect x="174" y="114" width="5" height="9" rx="2.5" fill="#FFFFFF"/>
+              <rect x="182" y="111" width="5" height="12" rx="2.5" fill="#FFFFFF"/>
+              <rect x="190" y="107" width="5" height="16" rx="2.5" fill="#8AC926"/>
+            </g>
+            <path d="M180 86L185 72" stroke="#8AC926" stroke-width="5" stroke-linecap="round"/>
+            <path d="M194 90L205 79" stroke="#8AC926" stroke-width="5" stroke-linecap="round"/>
+            <path d="M202 103L216 101" stroke="#8AC926" stroke-width="5" stroke-linecap="round"/>
+            <path d="M77 95C71 84 62 72 67 56C72 72 78 78 85 83" stroke="#1A6332" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M84 96C80 82 82 65 92 52C95 36 108 21 128 21C142 21 151 29 156 38C164 38 171 43 171 50C171 57 164 62 156 62C151 62 146 60 143 57C142 66 139 76 136 86C140 90 140 98 134 99H90C85 99 83 96 84 96Z" fill="#FFFFFF" stroke="#1A6332" stroke-width="6.5" stroke-linejoin="round"/>
+            <path d="M118 28C105 32 97 46 98 62C99 72 107 75 113 69C120 62 124 46 121 31" fill="#FFFFFF" stroke="#1A6332" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M135 44C138 39 144 39 147 44" stroke="#1A6332" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="169" cy="46" r="4.5" fill="#1A6332"/>
+            <path d="M124 79V98" stroke="#1A6332" stroke-width="5.5" stroke-linecap="round"/>
+            <path d="M98 85C104 83 111 86 113 94" stroke="#1A6332" stroke-width="5.5" stroke-linecap="round"/>
+          </svg>
